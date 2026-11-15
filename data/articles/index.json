@@ -1981,6 +1981,21 @@
       "data": "./data/articles/article-133.json",
       "dailyFrom": "2026-11-16",
       "difficultyLevel": 3
+    },
+    {
+      "id": "article-134",
+      "order": 133,
+      "title": "洗衣的三十六分鐘",
+      "author": "蔡家傑",
+      "category": "當代散文・時間與家庭記憶",
+      "intro": "蔡家傑從等待洗衣機的三十六分鐘寫起，對照自己計較時間碎片的焦躁與母親從容洗衣、回憶往事的方式。閱讀時可留意「金幣」「管子」「竹簡」等比喻如何逐步改變對時間與記憶的理解。",
+      "sourceUrl": "https://docs.google.com/document/d/1wD_38WxVixynd-Oc5hZsfFAV01XOnXLr/edit",
+      "type": "vernacular",
+      "paragraphCount": 12,
+      "ready": true,
+      "data": "./data/articles/article-134.json",
+      "dailyFrom": "2026-11-16",
+      "difficultyLevel": 4
     }
   ]
 }
