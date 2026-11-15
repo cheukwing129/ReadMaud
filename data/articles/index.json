@@ -1951,6 +1951,36 @@
       "data": "./data/articles/article-131.json",
       "dailyFrom": "2026-10-31",
       "difficultyLevel": 3
+    },
+    {
+      "id": "article-132",
+      "order": 131,
+      "title": "童年河的波光",
+      "author": "趙麗宏",
+      "category": "當代散文・童年記憶與閱讀",
+      "intro": "趙麗宏由蘇州河畔的童年寫到小說《童年河》的創作、讀者回應與海外翻譯。閱讀時可留意真實河流如何成為作品和記憶的意象，以及作者如何區分雪弟與自己。",
+      "sourceUrl": "https://docs.google.com/document/d/1PIpUona3lfxL3oXgfUS_YKKAN4DXzSNB/edit",
+      "type": "vernacular",
+      "paragraphCount": 11,
+      "ready": true,
+      "data": "./data/articles/article-132.json",
+      "dailyFrom": "2026-11-16",
+      "difficultyLevel": 3
+    },
+    {
+      "id": "article-133",
+      "order": 132,
+      "title": "禮物",
+      "author": "鄭郁萌",
+      "category": "當代散文・成長與社會關懷",
+      "intro": "鄭郁萌以里長的視角寫一名未報戶口、未曾上學的青年，從相遇、尋訪父親到他領證入學。閱讀時可留意兩份「禮物」的方向，以及「養大」與「長大」的差別。",
+      "sourceUrl": "https://docs.google.com/document/d/153_Y4JYwYGw8ghfcRwfE3jvkXpWCCsgR/edit",
+      "type": "vernacular",
+      "paragraphCount": 28,
+      "ready": true,
+      "data": "./data/articles/article-133.json",
+      "dailyFrom": "2026-11-16",
+      "difficultyLevel": 3
     }
   ]
 }
