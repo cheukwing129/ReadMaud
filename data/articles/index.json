@@ -1996,6 +1996,36 @@
       "data": "./data/articles/article-134.json",
       "dailyFrom": "2026-11-16",
       "difficultyLevel": 4
+    },
+    {
+      "id": "article-135",
+      "order": 134,
+      "title": "故園",
+      "author": "存朴",
+      "category": "當代散文・故鄉與故人",
+      "intro": "存朴在返鄉途中由荷蘭小說想起父親，繼而追憶哥哥、父母的故居與兒時友人 N。閱讀時可留意列車、河流、空地與祠堂如何串起出走、家族責任和故人離世的記憶。",
+      "sourceUrl": "https://docs.google.com/document/d/10pWT0HrUaj4K7j1I_AgoNPs2y_eHN048/edit",
+      "type": "vernacular",
+      "paragraphCount": 28,
+      "ready": true,
+      "data": "./data/articles/article-135.json",
+      "dailyFrom": "2026-11-29",
+      "difficultyLevel": 5
+    },
+    {
+      "id": "article-136",
+      "order": 135,
+      "title": "看火",
+      "author": "曾谷涵",
+      "category": "當代小說・鄉土與生命記憶",
+      "intro": "曾谷涵寫蒜仔在田間焚燒乾藤，火光牽起她與已故阿順的共同生活、一次失火的驚險與喪事記憶，鄰家女孩的招呼又令她想起百香果的來歷。閱讀時可留意「看火」如何同時指眼前的動作與阿順留下的叮嚀。",
+      "sourceUrl": "https://docs.google.com/document/d/18zyk-17_scGo8r1L6rXE5NiXF2AQjpIo/edit",
+      "type": "vernacular",
+      "paragraphCount": 9,
+      "ready": true,
+      "data": "./data/articles/article-136.json",
+      "dailyFrom": "2026-11-29",
+      "difficultyLevel": 4
     }
   ]
 }
