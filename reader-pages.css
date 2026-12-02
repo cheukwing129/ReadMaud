@@ -529,5 +529,5 @@ body.focus-mode .reader-settings-panel button,body.focus-mode .reader-settings-p
 
 /* Traditional Chinese Source Han Sans subset; one rare missing glyph falls back to the existing serif subset. */
 @font-face{font-family:"ReadMaud Source Sans";src:url(./assets/source-han-sans-tc.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"ReadMaud Source Sans Fallback";src:url(./assets/source-han-serif-tc.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+9B3D}
+@font-face{font-family:"ReadMaud Source Sans Fallback";src:url(./assets/source-han-serif-tc.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+4180,U+5450,U+641D,U+7484,U+79C3,U+7A09,U+9767,U+9B3D}
 body[data-reading-font="sourcehansans"] .readcard .original,body[data-reading-font="sourcehansans"] .page-flow[data-type] .page-paragraph .page-original,body[data-reading-font="sourcehansans"] .translation p,body[data-reading-font="sourcehansans"] .page-flow .page-translation,body[data-reading-font="sourcehansans"] .insight p{font-family:"ReadMaud Source Sans","ReadMaud Source Sans Fallback",var(--sans)}
