@@ -77,8 +77,12 @@
       "translation": "",
       "notes": [
         {
-          "term": "食，Tidur，是睏",
-          "explanation": "台語：此處「食」是吃，「睏」是睡覺；Tidur 是印尼語的睡覺。"
+          "term": "食",
+          "explanation": "台語：吃。"
+        },
+        {
+          "term": "睏",
+          "explanation": "台語：睡覺。"
         }
       ],
       "summary": "阿嬤與阿蒂混用台語和印尼語交談，敘事者反而無法加入。",
