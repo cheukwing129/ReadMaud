@@ -2118,21 +2118,6 @@
       "difficultyLevel": 3
     },
     {
-      "id": "article-143",
-      "order": 142,
-      "title": "獨善其身",
-      "author": "趙柏睿",
-      "type": "vernacular",
-      "category": "當代小品・親密與孤獨",
-      "intro": "趙柏睿以第三人稱寫一名男子赴約前後的焦慮與自我疏離。可留意摘下眼鏡、關門及禮貌回訊等動作，如何揭示渴望與人建立聯繫卻又害怕被人看見真實感受的矛盾。",
-      "sourceUrl": "https://docs.google.com/document/d/1DQPcx9zbBmcTe6uEC7b-c31BJ9Wxnx6p/edit",
-      "paragraphCount": 9,
-      "ready": true,
-      "data": "./data/articles/article-143.json",
-      "dailyFrom": "2026-12-03",
-      "difficultyLevel": 4
-    },
-    {
       "id": "article-144",
       "order": 143,
       "title": "保管期限",

@@ -27,6 +27,8 @@
 
 ### 新增文章
 
+**保留編號（2026-12-02）：** 《獨善其身》已撤下，`article-143`（`order: 142`）留空。下一篇新收錄的文章須優先使用此 ID、檔名及 order，並將索引項放在 `article-142` 與 `article-144` 之間。現有文章不重新編號或排序；填補後不再重用此編號。即使 Google Drive 合輯仍有《獨善其身》，也不要重新收錄該作品。
+
 1. 複製 `article-template.json`，存成 `data/articles/<id>.json`。使用唯一且固定的 ID，例如 `article-52`；檔名須與 ID 相同。
 2. 填寫文章內容。沿用既有欄位；`schemaVersion` 固定為 `1`。不需要在文章檔手動加入 `ready`。
 3. 在 `data/articles/index.json` 的 `articles` 陣列加入一筆索引資料：`id`、`order`、`title`、`author`、`type`、`category`、`intro`、`sourceUrl`、`paragraphCount`、`ready`、`dailyFrom` 和 `data`。其中 `data` 使用 `./data/articles/<id>.json`；`paragraphCount` 填段落數。`ready: true` 的文章須有 `dailyFrom`（YYYY-MM-DD），表示開始參與每日抽選的香港日期。新增文章或把文章改為 ready 時，請把 `dailyFrom` 設為下一個香港日期，避免當日的抽選名單因文章變動而改變。
