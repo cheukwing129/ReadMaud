@@ -2221,6 +2221,21 @@
       "data": "./data/articles/article-151.json",
       "dailyFrom": "2026-12-03",
       "difficultyLevel": 4
+    },
+    {
+      "id": "article-152",
+      "order": 151,
+      "title": "立字為據",
+      "author": "賴嘉騏",
+      "type": "vernacular",
+      "category": "當代小說・人工智能與書寫責任",
+      "intro": "賴嘉騏以AI訓練師與失語代書父親的對照，追問像人、真實與文字責任。可留意生成信的空白簽名、父親缺筆的手稿，以及兩次按下「我確定」如何回應開頭的工作指引。",
+      "sourceUrl": "https://docs.google.com/document/d/1HaGuxWQ3W8moGB_SAeV7osuNPYmqNE48/edit",
+      "paragraphCount": 134,
+      "ready": true,
+      "data": "./data/articles/article-152.json",
+      "dailyFrom": "2026-12-11",
+      "difficultyLevel": 5
     }
   ]
 }
