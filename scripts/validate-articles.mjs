@@ -24,6 +24,7 @@ export function validateArticleData(index, articleFiles, readArticle) {
     articleFiles.filter(name => name.endsWith('.json') && name !== 'index.json')
   );
   const referencedFiles = new Set();
+  const themes = new Set(Object.values(index.themeGroups || {}).flat());
   const seenIds = new Set();
   const seenOrders = new Set();
 
@@ -54,6 +55,10 @@ export function validateArticleData(index, articleFiles, readArticle) {
     }
     if (!['classical', 'vernacular'].includes(entry.type)) {
       fail(id, 'type 必須是 classical 或 vernacular。');
+    }
+    if (!Array.isArray(entry.themes) || entry.themes.length < 1 || entry.themes.length > 2 ||
+        new Set(entry.themes).size !== entry.themes.length || entry.themes.some(t => !themes.has(t))) {
+      fail(id, 'themes 必須選用 themeGroups 內一至兩個不同的主題。');
     }
     if (!Number.isInteger(entry.difficultyLevel) || entry.difficultyLevel < 1 || entry.difficultyLevel > 5) {
       fail(id, 'difficultyLevel 必須是 1 至 5 的整數。');
